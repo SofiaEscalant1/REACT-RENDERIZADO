@@ -40,7 +40,9 @@ export const FormularioMUI = ({ onLogin }) => {
 
     setError('')
     setNoError('Usuario logueado exitosamente')
-    onLogin(fullName.email)
+    setTimeout(() => {
+      onLogin(fullName.email)
+    }, 1500)
     setFullName({ id: '', email: '', password: '' })
   }
 

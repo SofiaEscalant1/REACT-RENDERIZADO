@@ -7,6 +7,7 @@ import { Home } from './views/Home';
 import { Register } from './views/Register';
 import { Login } from './views/Login';
 import { Cart } from './views/Cart';
+import { CardPizza } from './views/CardPizza';
 import { Pizza } from './views/Pizza';
 import { Profile } from './views/Profile';
 import { NotFound } from './views/Notfound';
@@ -17,7 +18,7 @@ const App = () => {
       <Navbar />
       <Routes>
         <Route
-        path="/" //poner la ruta
+        path="/"
         element={<Home/>}
         />
         <Route
@@ -31,6 +32,10 @@ const App = () => {
           <Route
         path="/cart"
         element={<Cart/>}
+        />
+        <Route
+        path="/CardPizza"
+        element={<CardPizza/>}
         />
           <Route
         path="/pizza/p001"
